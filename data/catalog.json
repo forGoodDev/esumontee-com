@@ -1,0 +1,1620 @@
+{
+  "source": "https://esumontee.com",
+  "capturedAt": "2026-12-09T11:02:43.605Z",
+  "sourceTotal": 86,
+  "categories": [
+    {
+      "id": 260190,
+      "name": "Торгон дээл",
+      "parent": null,
+      "order": 1
+    },
+    {
+      "id": 260201,
+      "name": "Торгон загварын дээл",
+      "parent": 260190,
+      "order": 1
+    },
+    {
+      "id": 260202,
+      "name": "Загварын даашинз",
+      "parent": null,
+      "order": 1
+    },
+    {
+      "id": 260203,
+      "name": "Эмэгтэй",
+      "parent": null,
+      "order": 1
+    },
+    {
+      "id": 260204,
+      "name": "Цамц",
+      "parent": 260203,
+      "order": 1
+    },
+    {
+      "id": 260205,
+      "name": "Юбка",
+      "parent": 260203,
+      "order": 1
+    },
+    {
+      "id": 260207,
+      "name": "Топ",
+      "parent": 260204,
+      "order": 1
+    },
+    {
+      "id": 260216,
+      "name": "Торгон хантааз",
+      "parent": 260203,
+      "order": 1
+    },
+    {
+      "id": 260377,
+      "name": "Эрэгтэй",
+      "parent": null,
+      "order": 1
+    },
+    {
+      "id": 260378,
+      "name": "Цамц",
+      "parent": 260377,
+      "order": 1
+    },
+    {
+      "id": 260379,
+      "name": "Хүрэм,кимоно",
+      "parent": 260377,
+      "order": 1
+    },
+    {
+      "id": 316097,
+      "name": "Хантааз",
+      "parent": 260207,
+      "order": 1
+    },
+    {
+      "id": 354907,
+      "name": "Хүрэм эмэгтэй",
+      "parent": null,
+      "order": 1
+    }
+  ],
+  "products": [
+    {
+      "id": 1009612,
+      "name": "Торгон чимэглэлтэй пиджак",
+      "sku": "NYC015",
+      "path": "/products/1009612",
+      "createdAt": "2026-12-03T09:25:32.886Z",
+      "shortDescription": "Хүр хорхойн торго\nГоёмсог шигтгээн чимэглэл\n\n 📌S size 50-58кг",
+      "categories": [
+        260207
+      ],
+      "price": 420000,
+      "sale": 294000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/ed9cc4c7-0d1f-4045-9a4b-25a8b420546f.jpg",
+        "https://cdn.zochil.shop/6279ec79-db0d-483d-a2dc-cbedfc639c80.jpg"
+      ]
+    },
+    {
+      "id": 1009610,
+      "name": "Хамбан мини даашинз",
+      "sku": "NYC01",
+      "path": "/products/1009610",
+      "createdAt": "2026-12-03T09:24:49.640Z",
+      "shortDescription": "Хамбан чимэглэлтэй даашинз\nГоёлын торон хормой\n\n 📌S size 50-55к\n 📌M size 58-62кг\n📌XL size 72-80кг",
+      "categories": [
+        260202
+      ],
+      "price": 450000,
+      "sale": 315000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/32d755f1-30f4-43c8-9874-357332981e58.jpg",
+        "https://cdn.zochil.shop/8be06b5c-5874-42f9-a0d9-83187023d710.jpg"
+      ]
+    },
+    {
+      "id": 1009608,
+      "name": "Мөр гардаг чимэглэлтэй даашинз",
+      "sku": "NYC08",
+      "path": "/products/1009608",
+      "createdAt": "2026-12-03T09:24:02.602Z",
+      "shortDescription": "Мөр гардаг чимэглэлтэй даашинз\nГоёлын торон хормой\n\n 📌M size 58-62кг",
+      "categories": [],
+      "price": 680000,
+      "sale": 476000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/438bf010-126c-455c-a305-0e86cbc212a7.jpg",
+        "https://cdn.zochil.shop/fef9db7f-9c8f-4da8-8843-069c3dee35bf.jpg"
+      ]
+    },
+    {
+      "id": 1009589,
+      "name": "Навчтай торон даашинз",
+      "sku": "NYC03",
+      "path": "/products/1009589",
+      "createdAt": "2026-12-03T08:41:57.303Z",
+      "shortDescription": "Шигтгээн чимэглэлтэй\nГоёлын тор\nНимгэн дотортой\n \n 📌M size 58-62кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        260202
+      ],
+      "price": 540000,
+      "sale": 378000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/358535a2-4201-452d-a76e-4e0b9d7631bc.jpg",
+        "https://cdn.zochil.shop/364b779c-fa51-4507-b146-7d01625e0f97.jpg",
+        "https://cdn.zochil.shop/8e4ce2cb-f01f-403f-9755-a33d8d3ed191.jpg"
+      ]
+    },
+    {
+      "id": 1009586,
+      "name": "Бэйж ягаан торгон корсет",
+      "sku": "NYC010",
+      "path": "/products/1009586",
+      "createdAt": "2026-12-03T08:37:40.617Z",
+      "shortDescription": "Хүр хорхойн торго\nГоёлын гар чимэглэл\nНимгэн дотортой\n \n📌XL size 72-80кг",
+      "categories": [
+        260207
+      ],
+      "price": 325000,
+      "sale": 227500,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/455824c5-9af9-4c0f-ad44-b2f1cb496354.jpg",
+        "https://cdn.zochil.shop/7ec958b2-872b-41d5-bb89-6295b98dca44.jpg",
+        "https://cdn.zochil.shop/34940ea1-70bc-4a4e-8757-5f24c9fb0848.jpg"
+      ]
+    },
+    {
+      "id": 1009569,
+      "name": "Хар торгон богино даашинз",
+      "sku": "NYC04",
+      "path": "/products/1009569",
+      "createdAt": "2026-12-03T08:21:09.416Z",
+      "shortDescription": "Хүр хорхойн торго\nХалаастай\nГоёлын арьсан бүс\nНимгэн дотортой\n \n📌S size 50-55кг\n📌2XL size 75-82кг",
+      "categories": [
+        260202
+      ],
+      "price": 460000,
+      "sale": 322000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b09d8df3-eb08-4b3b-93dc-100d33762716.jpg",
+        "https://cdn.zochil.shop/fcf879d7-0abd-4991-8944-c4154a0e419e.jpg",
+        "https://cdn.zochil.shop/889aa5ff-5a39-4cda-a098-eb1f7432f59e.jpg"
+      ]
+    },
+    {
+      "id": 1009560,
+      "name": "Ягаан үслэг оруулгатай хүрэм",
+      "sku": "K053",
+      "path": "/products/1009560",
+      "createdAt": "2026-12-03T08:11:45.805Z",
+      "shortDescription": "Үслэг оруулгатай\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 720000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/8937b6f4-1800-4529-ab67-8e88ce00900a.jpg",
+        "https://cdn.zochil.shop/4624ee2d-41e7-4473-8580-ae83b6842524.jpg"
+      ]
+    },
+    {
+      "id": 1009558,
+      "name": "Цэнхэр торгон хүрэм",
+      "sku": "K056",
+      "path": "/products/1009558",
+      "createdAt": "2026-12-03T08:11:01.846Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 750000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/9a0d17e4-b074-4a57-b58f-0bfeea5bc729.jpg",
+        "https://cdn.zochil.shop/8ffc8f82-3cb5-4af2-9181-38cc8458f4f2.jpg"
+      ]
+    },
+    {
+      "id": 1009557,
+      "name": "Хээтэй хар хүрэм",
+      "sku": "K054",
+      "path": "/products/1009557",
+      "createdAt": "2026-12-03T08:10:08.930Z",
+      "shortDescription": "Хамбан оруулга\nГоёлын товч \nНимгэн дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 720000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/5db40ea1-06c1-4ae8-ab60-a0cba3508105.jpg",
+        "https://cdn.zochil.shop/20d97893-4d90-4b10-8196-2b8588fc69c6.jpg"
+      ]
+    },
+    {
+      "id": 1000553,
+      "name": "Тод улаан торгон хантааз",
+      "sku": "X126",
+      "path": "/products/1000553",
+      "createdAt": "2026-11-18T09:39:47.457Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч\n\n 📌S size 50-58к\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        260216
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/415fda66-f545-44b5-9513-f327319b7b11.jpg",
+        "https://cdn.zochil.shop/0c07c6a2-81ca-418a-b01d-69aae1e12360.jpg"
+      ]
+    },
+    {
+      "id": 1000549,
+      "name": "Цэнхэр ягаан торгон хантааз",
+      "sku": "X127",
+      "path": "/products/1000549",
+      "createdAt": "2026-11-18T09:35:41.919Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч\n\n 📌S size 50-58к\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        260216
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/64788eb8-43b2-46a0-911f-e1e442cf8882.jpg",
+        "https://cdn.zochil.shop/e9368a4b-67e6-4847-ae8a-d19d0ec5c2e9.jpg"
+      ]
+    },
+    {
+      "id": 1000547,
+      "name": "Шаргал цэнхэр торгон хантааз",
+      "sku": "X125",
+      "path": "/products/1000547",
+      "createdAt": "2026-11-18T09:22:27.770Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч\n\n 📌S size 50-58к\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        260216
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/e84285d0-07e1-4875-9bee-e61901510d76.jpg",
+        "https://cdn.zochil.shop/bb0b4974-5eec-4ca2-8742-353168ac8509.jpg"
+      ]
+    },
+    {
+      "id": 1000545,
+      "name": "Цэнхэр торгон хантааз",
+      "sku": "X124",
+      "path": "/products/1000545",
+      "createdAt": "2026-11-18T09:18:17.350Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч\n\n 📌S size 50-58к\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        260216
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/af53448f-eeb0-4c66-9d77-3c0b1a4daf19.jpg",
+        "https://cdn.zochil.shop/25489b95-52fa-4ef2-a08a-96be24d4841b.jpg"
+      ]
+    },
+    {
+      "id": 1000543,
+      "name": "Саарал ногоон торгон хантааз",
+      "sku": "X121",
+      "path": "/products/1000543",
+      "createdAt": "2026-11-18T09:16:04.607Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч\n\n 📌S size 50-58к\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        260216
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b61daeaf-21b1-421e-8c0a-b80fc61eab24.jpg",
+        "https://cdn.zochil.shop/f4cd6ba9-8a43-46f3-ae71-32212fe669b5.jpg"
+      ]
+    },
+    {
+      "id": 1000541,
+      "name": "Бэйж торгон хантааз",
+      "sku": "X123",
+      "path": "/products/1000541",
+      "createdAt": "2026-11-18T09:13:44.206Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч\n\n 📌S size 50-58к\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        260216
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/3fd2b03e-5b3a-481c-ab0f-1e462cea8e16.jpg",
+        "https://cdn.zochil.shop/4c5a4b28-9ccb-4991-b34b-9b55781f8f80.jpg"
+      ]
+    },
+    {
+      "id": 1000538,
+      "name": "Хөх бор торгон хантааз",
+      "sku": "X122",
+      "path": "/products/1000538",
+      "createdAt": "2026-11-18T09:09:14.385Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч\n\n 📌S size 50-58к\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        260216
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/0a4538a1-9323-4434-bb78-2b84fa58a5fd.jpg",
+        "https://cdn.zochil.shop/f8797c64-5121-4924-9927-95fc99fd5800.jpg"
+      ]
+    },
+    {
+      "id": 1000520,
+      "name": "Хүрэн ягаан торгон хантааз",
+      "sku": "X119",
+      "path": "/products/1000520",
+      "createdAt": "2026-11-18T08:39:28.809Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч\n\n 📌S size 50-58к\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        260216
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a2d53c11-f0c3-4796-bd3e-55ca6a6a2f56.jpg",
+        "https://cdn.zochil.shop/7f58cc45-57f6-4556-b6c6-d1c5aed28d46.jpg"
+      ]
+    },
+    {
+      "id": 999784,
+      "name": "Зузаан дотортой торгон хүрэм",
+      "sku": "K044",
+      "path": "/products/999784",
+      "createdAt": "2026-11-17T07:40:47.024Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nЗузаан дотортой \n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 700000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/9add8a47-9773-4a0b-836b-759d70976341.jpg",
+        "https://cdn.zochil.shop/063de8b4-c241-4a82-92f5-9a01763c8764.jpg"
+      ]
+    },
+    {
+      "id": 999783,
+      "name": "Хөх ягаан торгон хүрэм",
+      "sku": "K045",
+      "path": "/products/999783",
+      "createdAt": "2026-11-17T07:39:42.606Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 680000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/278dd7b1-c6b3-495e-bce7-257671db799e.jpg",
+        "https://cdn.zochil.shop/fe919f07-b9a2-4cdb-bb57-191b192b5b4d.jpg"
+      ]
+    },
+    {
+      "id": 999728,
+      "name": "Хөх цэнхэр торгон хүрэм",
+      "sku": "K051",
+      "path": "/products/999728",
+      "createdAt": "2026-11-17T06:28:06.988Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 680000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c37a66d7-89a6-4890-92e0-93283f392db5.jpg",
+        "https://cdn.zochil.shop/29e0982f-a25f-40af-90ff-f1702ce7b18b.jpg"
+      ]
+    },
+    {
+      "id": 999724,
+      "name": "Нил ягаан торгон хүрэм",
+      "sku": "K041",
+      "path": "/products/999724",
+      "createdAt": "2026-11-17T06:22:12.073Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 680000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/7fc4137d-2c9a-4d8c-9abc-d5023a33b4ca.jpg",
+        "https://cdn.zochil.shop/60cbb686-1658-4e75-b513-66dfe034be86.jpg"
+      ]
+    },
+    {
+      "id": 999555,
+      "name": "Хатгамалтай хээтэй торгон хүрэм",
+      "sku": "K046",
+      "path": "/products/999555",
+      "createdAt": "2026-11-17T05:45:03.721Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 680000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a5f701b4-b2ef-4dca-8715-75acd92d0e1c.jpg",
+        "https://cdn.zochil.shop/7e3a6c6f-3252-47c8-a84b-de4e0df3f7a9.jpg"
+      ]
+    },
+    {
+      "id": 999550,
+      "name": "Зузаан дотортой торгон хүрэм",
+      "sku": "K043",
+      "path": "/products/999550",
+      "createdAt": "2026-11-17T05:39:32.244Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nЗузаан дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 700000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c1dda490-7c96-4d8c-b27d-cff49109d31c.jpg",
+        "https://cdn.zochil.shop/da5b3c96-846d-4db9-b95e-3acc5ee9a0c6.jpg"
+      ]
+    },
+    {
+      "id": 999548,
+      "name": "Зэсэн бор торгон хүрэм",
+      "sku": "K042",
+      "path": "/products/999548",
+      "createdAt": "2026-11-17T05:34:52.524Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 680000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/10fd8eaa-a372-42bb-b070-5f9167829412.jpg",
+        "https://cdn.zochil.shop/ff5da928-ddb3-4fc7-b072-eae2c6bca6ab.jpg"
+      ]
+    },
+    {
+      "id": 999529,
+      "name": "Хүрэн улаан торгон хүрэм",
+      "sku": "K040",
+      "path": "/products/999529",
+      "createdAt": "2026-11-17T04:46:41.014Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой\n \n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 680000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/68b407e5-e489-4f8d-b754-931072fdb649.jpg",
+        "https://cdn.zochil.shop/3027c088-21fa-4096-85af-6bf4c8bfa748.jpg"
+      ]
+    },
+    {
+      "id": 999520,
+      "name": "Нил ягаан торгон хүрэм",
+      "sku": "K050",
+      "path": "/products/999520",
+      "createdAt": "2026-11-17T04:16:40.478Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой\n\n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 680000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/ad2ec1e9-6293-45bb-8d34-bdebb77abf43.jpg",
+        "https://cdn.zochil.shop/733f08df-8805-4e09-9fed-fc3ab6fa9896.jpg"
+      ]
+    },
+    {
+      "id": 999508,
+      "name": "Оранж торгон хантааз",
+      "sku": "K047",
+      "path": "/products/999508",
+      "createdAt": "2026-11-17T04:06:22.702Z",
+      "shortDescription": "Хүр хорхойн торго\nХамбан эмжээр\nГоёлын товч \nНимгэн дотортой \n\n📌S size 50-58кг\n 📌M size 58-65кг\n 📌L size 65-72кг \n📌XL size 72-80кг",
+      "categories": [
+        354907
+      ],
+      "price": 680000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/5d24b746-1ad8-4593-863d-1c110d85aa8d.jpg",
+        "https://cdn.zochil.shop/9a082241-b0fa-4220-ab20-c5006c6908e6.jpg"
+      ]
+    },
+    {
+      "id": 964385,
+      "name": "Түүхий торгон дээл",
+      "sku": "Т0959",
+      "path": "/products/964385",
+      "createdAt": "2026-09-21T08:59:53.684Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c8193205-63c7-4655-902f-37f2d2c46d2c.jpg",
+        "https://cdn.zochil.shop/9171f286-7fa6-4ddf-aeb9-6e9f1d080812.jpg"
+      ]
+    },
+    {
+      "id": 964381,
+      "name": "100% Хүр хорхойн торгон дээл",
+      "sku": "T0964",
+      "path": "/products/964381",
+      "createdAt": "2026-09-21T08:58:00.924Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 1250000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/f792fd0a-e3c1-44f8-af56-02ae53f13e11.jpg"
+      ]
+    },
+    {
+      "id": 964378,
+      "name": "Хүр хорхойн торгон дээл",
+      "sku": "T0962",
+      "path": "/products/964378",
+      "createdAt": "2026-09-21T08:56:29.152Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b368b430-6956-4503-ab17-f76ad20be7d4.jpg"
+      ]
+    },
+    {
+      "id": 964375,
+      "name": "Хүр хорхойн торгон дээл",
+      "sku": "T0958",
+      "path": "/products/964375",
+      "createdAt": "2026-09-21T08:54:37.614Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 980000,
+      "sale": 686000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/67aa0f1f-5e88-4837-95d4-71e450570cd7.jpg"
+      ]
+    },
+    {
+      "id": 964372,
+      "name": "Түүхий торгон дээл",
+      "sku": "Т0963",
+      "path": "/products/964372",
+      "createdAt": "2026-09-21T08:53:02.340Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/d9c24c1c-d7b3-4c6a-91ee-5bd0157a7db5.jpg",
+        "https://cdn.zochil.shop/76c3aec9-7531-421d-9fef-d62feb7e511a.jpg"
+      ]
+    },
+    {
+      "id": 964368,
+      "name": "Торгон хантааз",
+      "sku": "X0117",
+      "path": "/products/964368",
+      "createdAt": "2026-09-21T08:50:01.368Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        316097
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/35145db1-ca6d-46a3-b495-c0de5e3736c2.jpg"
+      ]
+    },
+    {
+      "id": 964364,
+      "name": "Хүр хорхойн торгон дээл",
+      "sku": "T0961",
+      "path": "/products/964364",
+      "createdAt": "2026-09-21T08:48:42.233Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 980000,
+      "sale": 686000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/1a1d423a-e708-4af9-8611-668701523260.jpg"
+      ]
+    },
+    {
+      "id": 964361,
+      "name": "Хүр хорхойн торгон дээл",
+      "sku": "T0955",
+      "path": "/products/964361",
+      "createdAt": "2026-09-21T08:46:46.643Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 980000,
+      "sale": 686000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/87cc2d87-4e2a-4297-b705-52408203f79f.jpg",
+        "https://cdn.zochil.shop/2e325492-7914-4f9b-a2e9-2ffeeadcca0e.jpg"
+      ]
+    },
+    {
+      "id": 964346,
+      "name": "Торгон хантааз",
+      "sku": "X0118",
+      "path": "/products/964346",
+      "createdAt": "2026-09-21T08:40:30.600Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        316097
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/fd75ca1a-58ae-4bd6-b04f-b3664d58b9d0.jpg"
+      ]
+    },
+    {
+      "id": 964336,
+      "name": "Хүр хорхойн торгон дээл",
+      "sku": "Т0965",
+      "path": "/products/964336",
+      "createdAt": "2026-09-21T08:35:51.545Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 980000,
+      "sale": 686000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/d0a4b223-328d-4467-befb-f3fa1d0fa7c1.jpg"
+      ]
+    },
+    {
+      "id": 964320,
+      "name": "Түүхий торгон дээл",
+      "sku": "Т0957",
+      "path": "/products/964320",
+      "createdAt": "2026-09-21T08:26:32.842Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/84dc7e8e-55f0-41dc-86bf-bb539312fcbb.jpg",
+        "https://cdn.zochil.shop/9935fe90-0fc6-4722-84b8-a2f5cf4bdd6d.jpg"
+      ]
+    },
+    {
+      "id": 964316,
+      "name": "Хүр хорхойн торгон дээл",
+      "sku": "Т0960",
+      "path": "/products/964316",
+      "createdAt": "2026-09-21T08:24:08.021Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 980000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b6875dc4-b72a-4493-bcb7-aacbbe6d9a37.jpg",
+        "https://cdn.zochil.shop/a6f50a70-bc98-47bb-b269-4275e0ae3357.jpg"
+      ]
+    },
+    {
+      "id": 964312,
+      "name": "Түүхий торгон дээл",
+      "sku": "Т0954",
+      "path": "/products/964312",
+      "createdAt": "2026-09-21T08:21:47.692Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/2a365745-28f6-45f9-8c0e-4e15a2f1c7f2.jpg",
+        "https://cdn.zochil.shop/118c9451-4455-45d1-81ea-11882cc408e7.jpg"
+      ]
+    },
+    {
+      "id": 964290,
+      "name": "Хүр хорхойн торгон дээл",
+      "sku": "Т0956",
+      "path": "/products/964290",
+      "createdAt": "2026-09-21T08:07:18.112Z",
+      "shortDescription": "“Exclusive Limited Autumn Collection 2026”\n“Намрын онцгой шинэ цуглуулга 2026 Limited Edition”\nЭнэхүү загвар нь түүхий торго болон хүр хорхойн торгоор урласан бөгөөд эмэгтэй хүний байгалийн гоо үзэсгэлэн, эрхэмсэг төрх, үнэ цэнийг тодотгон илэрхийлнэ.\nХөнгөн, биед эвтэйхэн, агаар сайн нэвтрүүлэх торгоны нарийн бүтэц, зөөлөн уналт нь өмсөхөд тав тухтайгаас гадна загварын хэлбэрийг улам гоёмсог харагдуулна.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/7553d78a-8e4d-4851-b626-220b1912e967.jpg",
+        "https://cdn.zochil.shop/32e8d2dc-d659-408e-8540-a1eb1b296720.jpg"
+      ]
+    },
+    {
+      "id": 907995,
+      "name": "Морин хээтэй эмэгтэй цамц",
+      "sku": "W0142",
+      "path": "/products/907995",
+      "createdAt": "2026-07-01T10:37:39.686Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуу,гоёлын товч дахин давтагдашгүй морин хээ бүхий чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260203,
+        260204
+      ],
+      "price": 210000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/88d3bd15-73c1-4ff5-ba02-3e550fbb2722.jpg"
+      ]
+    },
+    {
+      "id": 907992,
+      "name": "Морин хээтэй эрэгтэй цамц",
+      "sku": "M0182",
+      "path": "/products/907992",
+      "createdAt": "2026-07-01T10:33:22.127Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуу,гоёлын товч дахин давтагдашгүй морин хээ бүхий чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 245000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/8250ce6e-4cdf-4209-981a-7249c2115e81.jpg"
+      ]
+    },
+    {
+      "id": 907988,
+      "name": "Морин хээтэй эрэгтэй цамц",
+      "sku": "M0188",
+      "path": "/products/907988",
+      "createdAt": "2026-07-01T10:26:35.463Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуу,гоёлын товч дахин давтагдашгүй морин хээ бүхий чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 245000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c5ce063f-b589-43ee-84d4-5b1f100b0967.jpg"
+      ]
+    },
+    {
+      "id": 907979,
+      "name": "Муслим даавуун эрэгтэй цамц",
+      "sku": "M0180",
+      "path": "/products/907979",
+      "createdAt": "2026-07-01T10:14:35.577Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуун, гоёлын товчтой, дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 245000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/e68ab015-b5ee-493d-a9fd-2ee3420a0c62.jpg"
+      ]
+    },
+    {
+      "id": 907972,
+      "name": "Муслим даавуун эрэгтэй цамц",
+      "sku": "M0181",
+      "path": "/products/907972",
+      "createdAt": "2026-07-01T10:07:34.571Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуун дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 245000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/ac5cf9a3-0f9b-4b31-a565-5fa934ea8e83.jpg"
+      ]
+    },
+    {
+      "id": 907967,
+      "name": "Муслим даавуун эмэгтэй цамц",
+      "sku": "W0135",
+      "path": "/products/907967",
+      "createdAt": "2026-07-01T10:03:30.361Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуун дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260203,
+        260204
+      ],
+      "price": 185000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/22a78ff6-7f8d-49e3-aabc-88a4d609a8f5.jpg"
+      ]
+    },
+    {
+      "id": 907959,
+      "name": "Морин хээтэй эрэгтэй цамц",
+      "sku": "M0187",
+      "path": "/products/907959",
+      "createdAt": "2026-07-01T09:55:31.275Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуу,гоёлын товч дахин давтагдашгүй морин хээ бүхий чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 245000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/373d00dc-f6f5-414d-85e7-76b17569b9c0.jpg"
+      ]
+    },
+    {
+      "id": 907950,
+      "name": "Муслим даавуун цамц",
+      "sku": "M0175",
+      "path": "/products/907950",
+      "createdAt": "2026-07-01T09:45:25.322Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуун дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 245000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/3b1492e6-fd52-423c-944a-333fcdfde55f.jpg"
+      ]
+    },
+    {
+      "id": 907949,
+      "name": "Түүхий торгон цамц",
+      "sku": "M0183",
+      "path": "/products/907949",
+      "createdAt": "2026-07-01T09:39:54.811Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд ТҮҮХИЙ ТОРГО, гоёлын товч дахин давтагдашгүй хээ бүхий чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/2fbd59d6-0719-4bbe-b9fa-bf418d3b838d.jpg",
+        "https://cdn.zochil.shop/69615338-ecc3-4b0d-9b17-05e1cdf3161a.jpg"
+      ]
+    },
+    {
+      "id": 907923,
+      "name": "Эмжээртэй даавуун цамц",
+      "sku": "M0184",
+      "path": "/products/907923",
+      "createdAt": "2026-07-01T09:21:05.183Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуун дахин давтагдашгүй хээ бүхий чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 242000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c5450e94-9b2e-4b13-9688-9577014cc121.jpg"
+      ]
+    },
+    {
+      "id": 907920,
+      "name": "Хээтэй тааран цамц",
+      "sku": "M0179",
+      "path": "/products/907920",
+      "createdAt": "2026-07-01T09:18:34.261Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд тааран даавуун дахин давтагдашгүй хээ бүхий чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 242000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/63c94d98-3222-4a5d-aca5-67c1290301d8.jpg"
+      ]
+    },
+    {
+      "id": 907918,
+      "name": "Морин хээтэй цамц",
+      "sku": "M0178",
+      "path": "/products/907918",
+      "createdAt": "2026-07-01T09:11:13.984Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд түүхий торго, гоёлын товч, дахин давтагдашгүй хээ бүхий чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 385000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/1b578493-4c0e-4067-9319-17fb3bb09ee9.jpg",
+        "https://cdn.zochil.shop/b82cbd8c-969c-474e-a618-aa418c83a634.jpg"
+      ]
+    },
+    {
+      "id": 907744,
+      "name": "Эмжээртэй даавуун цамц",
+      "sku": "M0185",
+      "path": "/products/907744",
+      "createdAt": "2026-07-01T04:38:55.112Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% хөвөн  даавуун дахин давтагдашгүй хээ бүхий чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260377,
+        260378
+      ],
+      "price": 242000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/8b75ea6f-87b7-4aba-b294-efcf0d2fe1ae.jpg"
+      ]
+    },
+    {
+      "id": 907740,
+      "name": "Шүрэн чимэглэлтэй даавуун цамц",
+      "sku": "W0125",
+      "path": "/products/907740",
+      "createdAt": "2026-07-01T04:13:25.121Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% тааран даавуу, гоёмсог циркон товч дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260203,
+        260204
+      ],
+      "price": 265000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/3721bb73-c4ee-4cf1-96a2-af4c7059c370.jpg"
+      ]
+    },
+    {
+      "id": 907262,
+      "name": "Шүрэн чимэглэлтэй топ",
+      "sku": "W0127",
+      "path": "/products/907262",
+      "createdAt": "2026-06-29T10:37:34.697Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд шифон,болон шүрэн чимэглэл,циркон шигтгээтэй товчтой дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260203,
+        260207
+      ],
+      "price": 242000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/14ab2b11-9cc0-49c4-a8d0-9c5cc2840074.jpg"
+      ]
+    },
+    {
+      "id": 907260,
+      "name": "Шүрэн чимэглэлтэй даавуун цамц",
+      "sku": "W0125",
+      "path": "/products/907260",
+      "createdAt": "2026-06-29T10:34:38.633Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% тааран даавуу, гоёмсог циркон товч дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [],
+      "price": 265000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/2875ec6e-7156-48ee-b688-f463ea193194.jpg"
+      ]
+    },
+    {
+      "id": 907259,
+      "name": "Шүрэн чимэглэлтэй топ",
+      "sku": "W0126",
+      "path": "/products/907259",
+      "createdAt": "2026-06-29T10:31:49.093Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд шифон,болон шүрэн чимэглэл,циркон шигтгээтэй товчтой дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260207,
+        260203
+      ],
+      "price": 242000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/845ab3c6-7369-419b-aac7-c89263582f83.jpg"
+      ]
+    },
+    {
+      "id": 907253,
+      "name": "Шүрэн чимэглэлтэй дээл",
+      "sku": "Z0142",
+      "path": "/products/907253",
+      "createdAt": "2026-06-29T10:18:06.649Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% даавуу, гоёлын тор, шүрэн чимэглэл дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260202
+      ],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/39b3a87f-af63-4a45-a0e6-31b9f968cb17.jpg"
+      ]
+    },
+    {
+      "id": 907252,
+      "name": "Шүрэн чимэглэлтэй даашинз",
+      "sku": "Z0149",
+      "path": "/products/907252",
+      "createdAt": "2026-06-29T10:15:47.377Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% силк, гоёлын тор,шүрэн чимэглэл дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [
+        260202
+      ],
+      "price": 580000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/f72a1ac9-1759-452d-ad0f-5aaaf3a1d76b.jpg"
+      ]
+    },
+    {
+      "id": 907251,
+      "name": "Шүрэн чимэглэлтэй даашинз",
+      "sku": "Z0148",
+      "path": "/products/907251",
+      "createdAt": "2026-06-29T10:14:23.281Z",
+      "shortDescription": "“SUMMER SPECIAL COLLECTION ” 2026🤍🤍🤍\n🌟 Материалын хувьд 100% силк, гоёлын тор, хүр хорхойн торго,шүрэн чимэглэл дахин давтагдашгүй чанартай материалтайгаараа онцлог юм.",
+      "categories": [],
+      "price": 480000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/37e1d537-7c90-4f64-a3df-df4adac9377a.jpg"
+      ]
+    },
+    {
+      "id": 885803,
+      "name": "Чимэглэлтэй торгон дээл",
+      "sku": "T0782",
+      "path": "/products/885803",
+      "createdAt": "2026-05-15T08:28:46.314Z",
+      "shortDescription": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸\nЗӨӨЛӨН ТАНСАГ, МӨНХИЙН ГОО ҮЗЭСГЭЛЭН\n🌟 Материалын хувьд хүр хорхойн торго, \n гар чимэглэл, шүр сувд,  хатгамал, материалтайгаараа онцлог юм.",
+      "categories": [
+        260190
+      ],
+      "price": 1250000,
+      "sale": 625000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/81bbd28b-baba-4b06-a661-04162616d204.jpg",
+        "https://cdn.zochil.shop/2d76850a-2a7e-4eff-9a11-2c15aec1d963.jpg"
+      ]
+    },
+    {
+      "id": 885774,
+      "name": "Хүр хорхойн торгон дээл",
+      "sku": "T0790",
+      "path": "/products/885774",
+      "createdAt": "2026-05-15T08:07:53.589Z",
+      "shortDescription": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸\nЗӨӨЛӨН ТАНСАГ, МӨНХИЙН ГОО ҮЗЭСГЭЛЭН\n🌟 Материалын хувьд хүр хорхойн торго, \n гар чимэглэл, шүр сувд,  хатгамал,  материалтайгаараа онцлог юм.",
+      "categories": [
+        260190
+      ],
+      "price": 1050000,
+      "sale": 840000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/ace04112-091c-467c-ab54-5bee032e3a6a.jpg"
+      ]
+    },
+    {
+      "id": 885770,
+      "name": "Шифон ханцуйтай торгон загварын дээл",
+      "sku": "Z0128",
+      "path": "/products/885770",
+      "createdAt": "2026-05-15T07:59:37.988Z",
+      "shortDescription": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸\nЗӨӨЛӨН ТАНСАГ, МӨНХИЙН ГОО ҮЗЭСГЭЛЭН\n🌟 Материалын хувьд хүр хорхойн торго, \n хатгамал, шифон материалтайгаараа онцлог юм.",
+      "categories": [
+        260201
+      ],
+      "price": 1100000,
+      "sale": 880000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/4136848f-087e-4a63-8863-4ad1cf4f4040.jpg"
+      ]
+    },
+    {
+      "id": 885767,
+      "name": "Хүр хорхойн торгон дээл",
+      "sku": "Т0781",
+      "path": "/products/885767",
+      "createdAt": "2026-05-15T07:56:21.410Z",
+      "shortDescription": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸\nЗӨӨЛӨН ТАНСАГ, МӨНХИЙН ГОО ҮЗЭСГЭЛЭН \n🌟 Материалын хувьд хүр хорхойн 70% торго, \n гоёлын чулуун товчтойгоороо онцлог юм.",
+      "categories": [
+        260190
+      ],
+      "price": 980000,
+      "sale": 490000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/4ba7e9ed-3720-4ad2-9668-5844fa4870d1.jpg"
+      ]
+    },
+    {
+      "id": 885762,
+      "name": "Шифон ханцуйтай торгон загварын дээл",
+      "sku": "Z0130",
+      "path": "/products/885762",
+      "createdAt": "2026-05-15T07:53:00.297Z",
+      "shortDescription": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸\nЗӨӨЛӨН ТАНСАГ, МӨНХИЙН ГОО ҮЗЭСГЭЛЭН\n🌟 Материалын хувьд хүр хорхойн торго, \n хатгамал, шифон материалтайгаараа онцлог юм.",
+      "categories": [
+        260201
+      ],
+      "price": 1100000,
+      "sale": 770000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/0d8b3c3f-12fb-48c2-9dd1-d77990a90fb2.jpg"
+      ]
+    },
+    {
+      "id": 885758,
+      "name": "Шифон ханцуйтай торгон загварын дээл",
+      "sku": "Z0129",
+      "path": "/products/885758",
+      "createdAt": "2026-05-15T07:45:53.333Z",
+      "shortDescription": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸\nЗӨӨЛӨН ТАНСАГ, МӨНХИЙН ГОО ҮЗЭСГЭЛЭН \n🌟 Материалын хувьд хүр хорхойн торго, \n гоёлын чулуун товчтойгоороо онцлог юм.",
+      "categories": [
+        260201
+      ],
+      "price": 980000,
+      "sale": 784000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/1e20dde7-30ed-460d-866d-c7a510c97260.jpg"
+      ]
+    },
+    {
+      "id": 885755,
+      "name": "Чимэглэлтэй торгон дээл",
+      "sku": "Т0785",
+      "path": "/products/885755",
+      "createdAt": "2026-05-15T07:40:37.891Z",
+      "shortDescription": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸\nЗӨӨЛӨН ТАНСАГ, МӨНХИЙН ГОО ҮЗЭСГЭЛЭН \n🌟 Материалын хувьд хүр хорхойн торго, \n гар чимэглэл, шүр сувд,  хатгамал, материалтайгаараа онцлог юм.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": 880000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/dc689ba5-c8ef-4449-b982-a41af94d2214.jpg"
+      ]
+    },
+    {
+      "id": 885747,
+      "name": "Чимэглэлтэй торгон дээл",
+      "sku": "Т0788",
+      "path": "/products/885747",
+      "createdAt": "2026-05-15T07:15:21.519Z",
+      "shortDescription": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸\nЗӨӨЛӨН ТАНСАГ, МӨНХИЙН ГОО ҮЗЭСГЭЛЭН \n🌟 Материалын хувьд хүр хорхойн торго, \n гар чимэглэл, шүр сувдан чимэглэл, гоёлын чулуун товчтойгоороо онцлог юм.",
+      "categories": [
+        260190
+      ],
+      "price": 1050000,
+      "sale": 525000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/4af2f809-564e-4c36-9ca2-ce717e748a26.jpg",
+        "https://cdn.zochil.shop/a4642b94-1b1f-4b74-ab1c-ea0287614731.jpg"
+      ]
+    },
+    {
+      "id": 861425,
+      "name": "Гоёлын товчтой пүүсүү дээл",
+      "sku": "Z0104",
+      "path": "/products/861425",
+      "createdAt": "2026-04-15T08:46:57.094Z",
+      "shortDescription": "Гоёлын товчтой мөртэй дээл \nТоргомсог зөөлөн пүүсүү материалтай\nНудраггүй",
+      "categories": [
+        260203,
+        260201
+      ],
+      "price": 980000,
+      "sale": 686000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/77003de5-26fd-40f0-a445-148d540d358e.jpg"
+      ]
+    },
+    {
+      "id": 861416,
+      "name": "Шүрэн чимэглэлтэй дээл",
+      "sku": "Т0548",
+      "path": "/products/861416",
+      "createdAt": "2026-04-15T08:40:05.241Z",
+      "shortDescription": "100% хүр хорхойн торгон дээл \nГоёлын шүрэн гар чимэглэлтэй\nНудраггүй дээл",
+      "categories": [
+        260203,
+        260190
+      ],
+      "price": 1450000,
+      "sale": 1160000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/3c6ec8b0-3753-4eca-b97f-c9ac32ab1e29.jpg"
+      ]
+    },
+    {
+      "id": 861414,
+      "name": "Шүрэн чимэглэлтэй мөртэй дээл",
+      "sku": "Z0109",
+      "path": "/products/861414",
+      "createdAt": "2026-04-15T08:33:55.630Z",
+      "shortDescription": "Гоёлын шүрэн гар чимэглэлтэй \nПүүсүү материалтай мөртэй дээл",
+      "categories": [
+        260203,
+        260201
+      ],
+      "price": 1450000,
+      "sale": 1160000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/9f5b5611-c91b-4305-8f24-3f1e4b864d44.jpg"
+      ]
+    },
+    {
+      "id": 861389,
+      "name": "Чимэглэлтэй торгон дээл",
+      "sku": "Т0653",
+      "path": "/products/861389",
+      "createdAt": "2026-04-15T07:38:01.898Z",
+      "shortDescription": "Есү монтэ брэндийн тусгайлан захиалсан лого бүхий хээтэй торго \nБүс болон нудраг дээр гоёмсог гар чимэглэлтэй\nНимгэн дотортой",
+      "categories": [
+        260203,
+        260190
+      ],
+      "price": 980000,
+      "sale": 686000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/be94251e-41a4-4e57-a71f-ddf2689e0c74.jpg",
+        "https://cdn.zochil.shop/f6c16693-ad4f-41a9-9887-20c20acf4618.jpg"
+      ]
+    },
+    {
+      "id": 858967,
+      "name": "Силкен загварын дээл",
+      "sku": "Z0113",
+      "path": "/products/858967",
+      "createdAt": "2026-04-13T10:06:40.288Z",
+      "shortDescription": "S size 50-55кг\nM size 58-62кг\nL size 64-70кг\nXL size 72-82кг",
+      "categories": [
+        260203,
+        260202
+      ],
+      "price": 286000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/ea42a6f5-e2dc-4198-8666-8d6a3886a92a.jpg"
+      ]
+    },
+    {
+      "id": 858949,
+      "name": "Силкен загварын дээл",
+      "sku": "Z0111",
+      "path": "/products/858949",
+      "createdAt": "2026-04-13T10:03:34.018Z",
+      "shortDescription": "S size 50-55кг\nM size 58-62кг\nL size 64-70кг\nXL size 72-82кг",
+      "categories": [
+        260202
+      ],
+      "price": 286000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/48285a02-1648-489c-a620-0fef8b22ae06.jpg"
+      ]
+    },
+    {
+      "id": 858948,
+      "name": "Тааран даавуун цамц",
+      "sku": "W0111",
+      "path": "/products/858948",
+      "createdAt": "2026-04-13T10:01:02.950Z",
+      "shortDescription": "S size 50-55кг\nM size 58-62кг\nL size 64-70кг\nXL size 72-82кг",
+      "categories": [
+        260203,
+        260204
+      ],
+      "price": 145000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a2dd745f-ae97-44f6-9a34-07374dec4506.jpg"
+      ]
+    },
+    {
+      "id": 774999,
+      "name": "Гоёлын товчтой торгон дээл",
+      "sku": "Т0988",
+      "path": "/products/774999",
+      "createdAt": "2026-01-07T10:48:02.555Z",
+      "shortDescription": "Esu monteE \n#developemongolstyle \n❄️WINTER MUSE SPECIAL COLLECTION 2025❄️\n(Өвлийн шинэ цуглуулга)\n⭐️Материалын хувьд хүр хорхойн торго, \n гар чимэглэл, шүр сувд,  хамбан материалтайгаараа онцлог.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": 880000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/d0437ba0-9838-4abc-a21b-f40a47ea4e43.jpg",
+        "https://cdn.zochil.shop/dc615b0e-7bdb-44bf-b591-2c1568212fb7.jpg",
+        "https://cdn.zochil.shop/c594261d-d546-4716-8dae-a231543bd225.jpg"
+      ]
+    },
+    {
+      "id": 774983,
+      "name": "Логотой торгон эмжээртэй дээл",
+      "sku": "Т0918",
+      "path": "/products/774983",
+      "createdAt": "2026-01-07T10:12:07.836Z",
+      "shortDescription": "Esu monteE \n#developemongolstyle \n❄️WINTER MUSE SPECIAL COLLECTION 2025❄️\n(Өвлийн шинэ цуглуулга)\n⭐️Материалын хувьд хүр хорхойн торго, \n гар чимэглэл, шүр сувд,  хамбан материалтайгаараа онцлог.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": 880000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/10871380-ee21-40c8-b204-9b538dd6ad84.jpg"
+      ]
+    },
+    {
+      "id": 774968,
+      "name": "Хамбан эмжээртэй торгон дээл",
+      "sku": "Т0847",
+      "path": "/products/774968",
+      "createdAt": "2026-01-07T09:36:04.160Z",
+      "shortDescription": "Esu monteE \n#developemongolstyle \n❄️WINTER MUSE SPECIAL COLLECTION 2025❄️\n(Өвлийн шинэ цуглуулга)\n⭐️Материалын хувьд хүр хорхойн торго, \n гар чимэглэл, шүр сувд,  хамбан материалтайгаараа онцлог.",
+      "categories": [
+        260190
+      ],
+      "price": 1100000,
+      "sale": 880000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/4156d129-1714-4880-9da5-32f2d9208cdd.jpg",
+        "https://cdn.zochil.shop/3460b5c1-52ba-44c1-a0df-bf9181d96a85.jpg"
+      ]
+    },
+    {
+      "id": 774947,
+      "name": "Цагаан үслэг эмжээртэй мөртэй дээл",
+      "sku": "Z0116",
+      "path": "/products/774947",
+      "createdAt": "2026-01-07T08:56:26.180Z",
+      "shortDescription": "Esu monteE \n#developemongolstyle \n❄️WINTER MUSE SPECIAL COLLECTION 2025❄️\n(Өвлийн шинэ цуглуулга)\n⭐️Материалын хувьд хүр хорхойн торго, \n гар чимэглэл, шүр сувд,  хамбан материалтайгаараа онцлог.",
+      "categories": [
+        260201
+      ],
+      "price": 1250000,
+      "sale": 960000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/1c4ff3cb-8af3-4aac-bb5a-973545e7746e.jpg",
+        "https://cdn.zochil.shop/35e838df-2f52-45d8-af9a-46c4ea32a9c2.jpg",
+        "https://cdn.zochil.shop/72d41fe4-0adf-40e9-aa53-54d997e26ddd.jpg"
+      ]
+    },
+    {
+      "id": 774901,
+      "name": "Саарал үслэг эмжээртэй мөртэй дээл",
+      "sku": "Z0117",
+      "path": "/products/774901",
+      "createdAt": "2026-01-07T08:17:25.525Z",
+      "shortDescription": "Esu monteE \n#developemongolstyle \n❄️WINTER MUSE SPECIAL COLLECTION 2025❄️\n(Өвлийн шинэ цуглуулга)\n⭐️Материалын хувьд хүр хорхойн торго, \n гар чимэглэл, шүр сувд,  хамбан материалтайгаараа онцлог.",
+      "categories": [
+        260201
+      ],
+      "price": 1200000,
+      "sale": 840000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/9ef1bb0d-52b7-4c0e-b70a-329b9b03ba6a.jpg",
+        "https://cdn.zochil.shop/0265afe1-2f5b-43a3-a77c-a792e839a1ee.jpg",
+        "https://cdn.zochil.shop/851648b2-43f0-444a-9e02-8a72cd778753.jpg"
+      ]
+    },
+    {
+      "id": 717231,
+      "name": "Япон торгон хантааз",
+      "sku": "X026",
+      "path": "/products/717231",
+      "createdAt": "2025-09-24T09:26:11.400Z",
+      "shortDescription": "Япон торгон хантааз",
+      "categories": [
+        260203,
+        260216
+      ],
+      "price": 345000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/61e3daa2-fbd9-434e-a4f5-fa31882e9bf5.jpg"
+      ]
+    },
+    {
+      "id": 717203,
+      "name": "Ногоон урт юбка",
+      "sku": "Y054",
+      "path": "/products/717203",
+      "createdAt": "2025-09-24T09:08:51.342Z",
+      "shortDescription": "Торгон атласан материалтай урт юбка\nБүсний үзүүртэй гоёмсог унжуургатай",
+      "categories": [
+        260203,
+        260205
+      ],
+      "price": 245000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/fd324c68-b483-40c6-8cc9-c23f99b1af56.jpg"
+      ]
+    },
+    {
+      "id": 717200,
+      "name": "Хагас ханцуйтай цамц",
+      "sku": "W0180",
+      "path": "/products/717200",
+      "createdAt": "2025-09-24T09:03:55.460Z",
+      "shortDescription": "Гоёмсог хээтэй нимгэн цамц\nУрдаа цахилгаантай,захандаа шигтгээн чимэглэлтэй",
+      "categories": [
+        260203,
+        260204
+      ],
+      "price": 220000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c84269a4-0d72-406b-a21d-eaed589ca029.jpg",
+        "https://cdn.zochil.shop/35d32635-7d13-4ad9-a6ba-5e49558574af.jpg"
+      ]
+    },
+    {
+      "id": 717140,
+      "name": "Туулайн ноолууран даашинз",
+      "sku": "Z0103",
+      "path": "/products/717140",
+      "createdAt": "2025-09-24T08:09:27.885Z",
+      "shortDescription": "Туулайн ноолууран даашинз\nГоёмсог чимэглэл,эсгүүрийн сонирхолтой шийдэлтэй бүстэй",
+      "categories": [
+        260202
+      ],
+      "price": 520000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a72975b1-4191-4346-a31e-43f123dc2c0f.jpg",
+        "https://cdn.zochil.shop/270b4a33-85fb-424f-a873-fd7b1e728fd8.jpg"
+      ]
+    },
+    {
+      "id": 717131,
+      "name": "Esu montee логотой торгон дээл",
+      "sku": "Т0454",
+      "path": "/products/717131",
+      "createdAt": "2025-09-24T07:43:38.372Z",
+      "shortDescription": "Тусгайлан захиалгаар хийлгэсэн Esu monteE логотой торгон дээл\nНудраг бүсийг хамбан материалаар хийсэн бөгөөд дээр нь гоёмсог гар чимэглэлтэй",
+      "categories": [
+        260190
+      ],
+      "price": 980000,
+      "sale": 686000,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/25b0e898-89bc-4791-a486-c6da75ad7edc.jpg",
+        "https://cdn.zochil.shop/6dbada84-3317-461c-bced-53d4008e03d2.jpg"
+      ]
+    }
+  ]
+}
