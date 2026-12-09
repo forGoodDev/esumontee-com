@@ -1,0 +1,182 @@
+:root,
+[data-theme="day"] {
+  /* Extracted from Esu monteE raw-silk emblem & palace couture campaign */
+  --bg: #ece8df;
+  --bg-elevated: #e2ddd1;
+  --surface: #f5f2eb;
+  --surface-strong: #e8e3d8;
+  --ink: #232119;
+  --ink-muted: #625d4e;
+  --olive: #534d3b;
+  --olive-deep: #3b3628;
+  --olive-soft: rgba(83, 77, 59, 0.12);
+  --lacquer: #a83c2d;
+  --border: rgba(35, 33, 25, 0.13);
+  --border-strong: rgba(83, 77, 59, 0.36);
+  --glass: rgba(245, 242, 235, 0.88);
+  --shadow: 0 22px 54px -24px rgba(35, 33, 25, 0.26);
+  color-scheme: light;
+}
+
+[data-theme="night"] {
+  --bg: #14130f;
+  --bg-elevated: #1e1c16;
+  --surface: #26231c;
+  --surface-strong: #322e24;
+  --ink: #f5f1e8;
+  --ink-muted: #bfb8a6;
+  --olive: #c7b68d;
+  --olive-deep: #dfd0aa;
+  --olive-soft: rgba(199, 182, 141, 0.15);
+  --lacquer: #e06552;
+  --border: rgba(245, 241, 232, 0.12);
+  --border-strong: rgba(199, 182, 141, 0.38);
+  --glass: rgba(20, 19, 15, 0.9);
+  --shadow: 0 26px 60px -20px rgba(0, 0, 0, 0.75);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Onest Variable", "Onest", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.font-editorial {
+  font-family: var(--font-cormorant), Georgia, "Times New Roman", serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-only {
+    display: inline-flex;
+  }
+}
+
+/* Heritage Couture Hero */
+.couture-hero {
+  background:
+    radial-gradient(circle at 80% 25%, rgba(199, 182, 141, 0.2), transparent 46%),
+    radial-gradient(circle at 12% 85%, rgba(168, 60, 45, 0.18), transparent 45%),
+    linear-gradient(140deg, #1b1913 0%, #2d291f 55%, #201d16 100%);
+  color: #f6f2e8;
+  border-bottom: 1px solid rgba(199, 182, 141, 0.24);
+  position: relative;
+  overflow: hidden;
+}
+
+.lookbook-wrap {
+  perspective: 1200px;
+}
+
+.lookbook-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid rgba(246, 242, 232, 0.22);
+  box-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.65);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+  will-change: transform;
+}
+
+.lookbook-frame img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lookbook-frame:hover img {
+  transform: scale(1.04);
+}
+
+/* Garment Cards */
+.garment-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    box-shadow 0.3s ease;
+}
+
+.garment-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+.btn-olive {
+  background: var(--olive);
+  color: #faf7f0;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+[data-theme="night"] .btn-olive {
+  color: #191711;
+}
+
+.btn-olive:hover {
+  background: var(--olive-deep);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-outline:hover {
+  background: var(--olive-soft);
+  border-color: var(--olive);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .lookbook-frame,
+  .lookbook-frame img,
+  .garment-card,
+  .btn-olive,
+  .btn-outline {
+    transition: none !important;
+    transform: none !important;
+  }
+}
